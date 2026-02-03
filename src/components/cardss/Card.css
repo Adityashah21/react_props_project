@@ -1,0 +1,33 @@
+.Card{
+  width: 250px;
+  background: #1e1e2f;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.Card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+.Card h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #ffd700; /* hero name highlight */
+}
+
+.Card p {
+  font-size: 14px;
+  margin: 4px 0;
+  color: #dcdcdc;
+}
+
+.Card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
